@@ -74,7 +74,7 @@ const Hero = () => {
         />
 
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-[radial-gradient(circle_at_center,rgba(139,92,246,0.03)_0%,transparent_70%)]" />
-        <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-[0.05] mix-blend-overlay" />
+        <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20viewBox=%220%200%20200%20200%22%20xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter%20id=%22noiseFilter%22%3E%3CfeTurbulence%20type=%22fractalNoise%22%20baseFrequency=%220.65%22%20numOctaves=%223%22%20stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect%20width=%22100%25%22%20height=%22100%25%22%20filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E')] opacity-[0.05] mix-blend-overlay" />
 
         {/* Tactical Grid Interlace with Parallax */}
         <motion.div
@@ -92,29 +92,30 @@ const Hero = () => {
           className="absolute left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent z-10 opacity-30 blur-[1px]"
         />
 
-        {/* Floating Data Packets */}
-        <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          {[...Array(8)].map((_, i) => (
-            <motion.div
-              key={i}
-              animate={{
-                y: ["100vh", "-20vh"],
-                opacity: [0, 0.3, 0],
-                scale: [0.8, 1.2, 0.8],
-              }}
-              transition={{
-                duration: 15 + Math.random() * 20,
-                repeat: Infinity,
-                delay: Math.random() * 20,
-                ease: "linear",
-              }}
-              style={{
-                left: `${10 + Math.random() * 80}%`,
-              }}
-              className="absolute w-px h-24 bg-gradient-to-t from-transparent via-primary/60 to-transparent"
-            />
-          ))}
-        </div>
+        {mounted && (
+          <div className="absolute inset-0 overflow-hidden pointer-events-none">
+            {[...Array(8)].map((_, i) => (
+              <motion.div
+                key={i}
+                animate={{
+                  y: ["100vh", "-20vh"],
+                  opacity: [0, 0.3, 0],
+                  scale: [0.8, 1.2, 0.8],
+                }}
+                transition={{
+                  duration: 15 + Math.random() * 20,
+                  repeat: Infinity,
+                  delay: Math.random() * 20,
+                  ease: "linear",
+                }}
+                style={{
+                  left: `${10 + Math.random() * 80}%`,
+                }}
+                className="absolute w-px h-24 bg-gradient-to-t from-transparent via-primary/60 to-transparent"
+              />
+            ))}
+          </div>
+        )}
       </div>
 
       {/* Floating Tactical Readouts */}

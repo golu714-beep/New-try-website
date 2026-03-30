@@ -330,9 +330,13 @@ const OnboardingFlow = () => {
 
           {/* Animated Connecting Links */}
           <div className="hidden lg:block absolute inset-0 -z-10 pointer-events-none">
-            <svg className="w-full h-full opacity-10">
+            <svg
+              className="w-full h-full opacity-10"
+              viewBox="0 0 100 100"
+              preserveAspectRatio="none"
+            >
               <path
-                d="M 12.5% 50% L 87.5% 50%"
+                d="M 12.5 50 L 87.5 50"
                 stroke="white"
                 strokeWidth="1"
                 strokeDasharray="4 4"

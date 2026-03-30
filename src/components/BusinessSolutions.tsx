@@ -300,7 +300,7 @@ const BusinessSolutions = () => {
               <div className="px-6 pb-6 mt-auto">
                 <div className="h-48 w-full border border-white/[0.04] bg-white/[0.01] rounded-xl relative overflow-hidden group-hover:bg-white/[0.02] transition-colors duration-500">
                   {/* Grainy Noise Overlay */}
-                  <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-[0.03] pointer-events-none" />
+                  <div className="absolute inset-0 bg-[url('data:image/svg+xml,%3Csvg%20viewBox=%220%200%20200%20200%22%20xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter%20id=%22noiseFilter%22%3E%3CfeTurbulence%20type=%22fractalNoise%22%20baseFrequency=%220.65%22%20numOctaves=%223%22%20stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect%20width=%22100%25%22%20height=%22100%25%22%20filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E')] opacity-[0.03] pointer-events-none" />
 
                   {/* Top Left Module Pill */}
                   <div className="absolute top-4 left-4 z-10 scale-90 origin-top-left flex items-center gap-2 px-2.5 py-1 rounded-md bg-white/5 border border-white/10 backdrop-blur-md">
